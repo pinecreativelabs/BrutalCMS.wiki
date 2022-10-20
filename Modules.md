@@ -4,27 +4,16 @@ There are two types of modules: **Groundwork** and **Developer**. Groundwork mod
 
 ## Groundwork Modules
 Groundwork modules provide the basis for building your application. They are either required or optional. 
-
-### SAD
-**System Admin Dashboard Module** [*Required*]
-
-Modify system and application settings. 
-
-**General Settings**
-- System Defaults
-- Enabled Modules
-- Developer Resources
-- Access Restrictions
-- Cookie Consent
-
-**System Pages**
-- Error Pages
-- Coming Soon
-- Maintenance Mode
-
-**SEO Settings**
-- Default META Data
-- Tracking Codes
+### Required
+- **SAD**: System Admin Dashboard
+- **PAD**: Profile Admin Dashboard
+- **FAM**: File Asset Manager
+- **PAGES**: Page Administrative Generator Environment System
+- **BLUEPRINT**: Layout and Theme Management
+### Optional
+- **CAD**: Content Article Display
+- **CRUDE**: Create Read Update Data Environment
+- **DICK**: Daily Integrated Content Keeper
 
 ## Developer Modules
 **Developer modules are *NOT* included with the Groundwork Release, and will be made available in the Developer Release (2nd BETA).**
