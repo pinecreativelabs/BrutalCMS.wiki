@@ -11,10 +11,10 @@ Groundwork modules provide the basis for building your application. They are eit
 Modify system and application settings. 
 
 **General Settings**
-- System Defaults *(Sitename, date/time formats, default theme)*
-- Enabled Modules *(enabled / disable BOS modules)*
-- Developer Resources *(set jquery version, icon library, developer mode)*
-- Access Restrictions *(account registration and login settings)*
+- System Defaults
+- Enabled Modules
+- Developer Resources
+- Access Restrictions
 - Cookie Consent
 
 **System Pages**
