@@ -5,8 +5,8 @@ There are two types of modules: **Groundwork** and **Developer**. Groundwork mod
 ## Groundwork Modules
 Groundwork modules provide the basis for building your application. They are either required or optional. 
 
-### **SAD (System Admin Dashboard)**
-*required*
+### SAD (System Admin Dashboard)
+**(*required*)**
 
 ## Developer Modules
 **Developer modules are *NOT* included with the Groundwork Release, and will be made available in the Developer Release (2nd BETA).**
