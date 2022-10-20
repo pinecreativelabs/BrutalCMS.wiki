@@ -6,7 +6,23 @@ There are two types of modules: **Groundwork** and **Developer**. Groundwork mod
 Groundwork modules provide the basis for building your application. They are either required or optional. 
 
 ### SAD (System Admin Dashboard)
-**[*Required.*]**
+**[*Required*]** Modify system and application settings. 
+
+**General Settings**
+- System Defaults *(Sitename, date/time formats, default theme)*
+- Enabled Modules *(enabled / disable BOS modules)*
+- Developer Resources *(set jquery version, icon library, developer mode)*
+- Access Restrictions *(account registration and login settings)*
+- Cookie Consent
+
+**System Pages**
+- Error Pages
+- Coming Soon
+- Maintenance Mode
+
+**SEO Settings**
+- Default META Data
+- Tracking Codes
 
 ## Developer Modules
 **Developer modules are *NOT* included with the Groundwork Release, and will be made available in the Developer Release (2nd BETA).**
