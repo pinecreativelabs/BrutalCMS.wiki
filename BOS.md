@@ -3,6 +3,8 @@ BOS is the back-end dashboard where content data is managed. It is where all fil
 
 The structure of BOS is organized into "Toolkits". There are 9 toolkit folders that contain modules and other system files. 
 
+The root BOS directory includes index, login, logout, registration, and a few function scripts. 
+
 ### BAT
 **(Base Application Toolkit)**
 
