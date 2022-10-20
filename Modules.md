@@ -23,5 +23,7 @@ password: **rootpass**
 
 Upon first use, make sure to change your SEDIT password by clicking the key icon in the top right corner.
 
+**NOTE:** *SEDIT requires PHP 7 or newer!*
+
 ## Developer Modules
 **Developer modules are *NOT* included with the Groundwork Release, and will be made available in the Developer Release (2nd BETA).**
