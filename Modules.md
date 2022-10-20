@@ -15,7 +15,7 @@ Groundwork modules provide the basis for building your application. They are eit
 - **CRUDE**: Create Read Update Data Environment
 - **DICK**: Daily Integrated Content Keeper
 ### SEDIT
-There is an additional source editor tool (**SEDIT**) that available exclusively to the superuser (**bosadmin**). The application allows for the editing of source files and folders via a web browser. To access it, go to:
+There is an additional source editor tool (**SEDIT**) that is available exclusively to the superuser (**bosadmin**). The application allows for the editing of source files and folders via a web browser. To access it, go to:
 
 **/bos/sat/sedit**
 
