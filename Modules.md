@@ -27,3 +27,10 @@ Upon first use, make sure to change your SEDIT password by clicking the key icon
 
 ## Developer Modules
 **Developer modules are *NOT* included with the Groundwork Release, and will be made available in the Developer Release (2nd BETA).**
+- **EDU**: Educational Deployment Utility
+- **HAPI**: Hub API
+- **JACK**: Joined Ajax Content Keeper
+- **MAD**: Marketing Admin Dashboard
+- **PAWS**: Post Admin and Writer System
+- **SHOP**: Sales Helper for Online Products
+- **SLIDES**: Presentation management
