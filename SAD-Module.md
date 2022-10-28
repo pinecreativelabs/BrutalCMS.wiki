@@ -39,5 +39,15 @@ Specify which modules will be loaded in BOS.
 ## System Pages
 Configure settings for your application's system pages. 
 
+### Error Pages
+
+### Coming Soon
+
+### Maintenance Mode
+
 ## SEO Settings
 Configure default SEO tags and tracking codes.
+
+### Default META Data
+
+### Tracking Codes
