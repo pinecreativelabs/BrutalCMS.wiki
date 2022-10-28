@@ -63,5 +63,14 @@ Configure settings for your application's system pages.
 Configure default SEO tags and tracking codes.
 
 ### Default META Data
+- **Meta Title**: Default title of application
+- **Meta Description**: Default description of application
+- **Enable Twitter Card**: Add Twitter meta data to page headers
+- **Twiter Handle**: Twitter username
+- **Twitter Image URL**: full URL path to image used for sharing a link on Twitter
+- **Enable Open Graph Data**: add Facebook open graph data to page headers
+- **Open Graph Image URL**: full URL path to image used for sharing a link on Facebook
 
 ### Tracking Codes
+- **Mode**: *off* = disabled; *Google Analytics* = only GA tracking enabled; *third parties* = only third party tracking codes enabled; *all on* = all tracking codes enabled
+- **Code Position**: place tracking codes in either header or footer
