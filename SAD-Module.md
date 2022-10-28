@@ -40,10 +40,24 @@ Specify which modules will be loaded in BOS.
 Configure settings for your application's system pages. 
 
 ### Error Pages
+- **Mode**: set to *dynamic* for PHP-based error pages; set to *custom* for HTML error pages
+- **403 Forbidden**
+- **404 Not Found**
+- **405 Method Not Allowed**
+- **408 Request Timeout**
+- **500 Internal Server Error**
+- **502 Bad Gateway**
+- **504 Gateway Timeout**
 
 ### Coming Soon
+- **Redirect User Group**: specify who should be redirected to the Coming Soon page
+- **Template**: select a template to be applied to Coming Soon page
+- **Header Text**: Coming Soon header text
+- **Body Text**: Coming Soon body text
 
 ### Maintenance Mode
+- **Mode**: enable to redirect all users to Maintenance Mode page
+- **Message**: text displayed on Maintenance Mode page
 
 ## SEO Settings
 Configure default SEO tags and tracking codes.
